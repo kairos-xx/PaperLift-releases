@@ -1,0 +1,7 @@
+- [Home](Home.md)
+- [Installing](Installing.md)
+- [Getting started](Getting-Started.md)
+- [Lights](Lights.md)
+- [Paper and materials](Paper-and-Materials.md)
+- [Shortcuts and projects](Shortcuts-and-Projects.md)
+- [Troubleshooting](Troubleshooting.md)
